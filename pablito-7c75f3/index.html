@@ -7,20 +7,22 @@
 <title>Para Pablito</title>
 <meta property="og:title" content="Un mensaje para Pablito 🎬">
 <meta property="og:description" content="Despedida de Multimedia · 27 DICIEMBRE 2026">
-<meta name="theme-color" content="#121829">
+<meta name="theme-color" content="#fffaee">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=JetBrains+Mono:wght@500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
 <style>
   :root {
-    color-scheme: dark;
-    --fondo: #121829;
-    --fondo-2: #1a2240;
-    --texto: #f3eee4;
-    --tenue: #98a1bd;
-    --oro: #f2c14e;
-    --tally: #ff4d4f;
-    --linea: rgba(243, 238, 228, .55);
+    color-scheme: light;
+    /* colores de la tarjeta de invitación */
+    --fondo: #fffaee;      /* crema */
+    --celeste: #78a2d2;    /* letras y bordes de la tarjeta */
+    --celeste-hondo: #4a76b0; /* mismo celeste, más profundo para texto chico */
+    --carbon: #4e4e4e;     /* bengalas */
+    --texto: #3a3b40;
+    --tenue: #85868c;
+    --tally: #e0544c;
+    --linea: var(--celeste);
     --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
     --cuerpo: "Newsreader", Georgia, "Times New Roman", serif;
     --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
@@ -29,9 +31,7 @@
   html, body { margin: 0; }
   body {
     min-height: 100svh;
-    background:
-      radial-gradient(120% 70% at 50% 0%, var(--fondo-2) 0%, transparent 70%),
-      var(--fondo);
+    background: var(--fondo);
     color: var(--texto);
     font-family: var(--cuerpo);
     padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
@@ -72,7 +72,7 @@
   .rec i {
     width: 10px; height: 10px; border-radius: 50%;
     background: var(--tally);
-    box-shadow: 0 0 10px var(--tally);
+    box-shadow: 0 0 8px rgba(224, 84, 76, .5);
     animation: titilar 1.2s steps(1) infinite;
   }
   @keyframes titilar { 50% { opacity: .15; } }
@@ -85,7 +85,7 @@
     font-size: 12px;
     letter-spacing: .14em;
     text-transform: uppercase;
-    color: var(--oro);
+    color: var(--celeste-hondo);
   }
   .mensaje { margin: 0; display: flex; flex-direction: column; gap: 1em; }
   .mensaje p {
@@ -99,7 +99,7 @@
     font-size: clamp(1.05rem, 4vw, 1.2rem);
     color: var(--tenue);
     padding-top: .9em;
-    border-top: 1px dashed rgba(152, 161, 189, .35);
+    border-top: 1px dashed rgba(120, 162, 210, .6);
   }
 
   /* zócalo */
@@ -112,8 +112,8 @@
     animation: entrar .7s cubic-bezier(.2, .8, .2, 1) .4s both;
   }
   .zocalo-nombre {
-    background: var(--oro);
-    color: #1a1406;
+    background: var(--celeste-hondo);
+    color: var(--fondo);
     font-family: var(--display);
     font-weight: 800;
     font-size: clamp(2.2rem, 11vw, 3.2rem);
@@ -123,7 +123,7 @@
   }
   .zocalo-sub {
     align-self: flex-start;
-    background: var(--texto);
+    background: var(--carbon);
     color: var(--fondo);
     font-family: var(--mono);
     font-size: 11.5px;
