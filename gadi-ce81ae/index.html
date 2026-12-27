@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Para Gadi</title>
+<meta property="og:title" content="Un mensaje para Gadi 🎬">
+<meta property="og:description" content="Despedida de Multimedia · 2026">
+<meta name="theme-color" content="#121829">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=JetBrains+Mono:wght@500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+<style>
+  :root {
+    color-scheme: dark;
+    --fondo: #121829;
+    --fondo-2: #1a2240;
+    --texto: #f3eee4;
+    --tenue: #98a1bd;
+    --oro: #f2c14e;
+    --tally: #ff4d4f;
+    --linea: rgba(243, 238, 228, .55);
+    --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --cuerpo: "Newsreader", Georgia, "Times New Roman", serif;
+    --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100svh;
+    background:
+      radial-gradient(120% 70% at 50% 0%, var(--fondo-2) 0%, transparent 70%),
+      var(--fondo);
+    color: var(--texto);
+    font-family: var(--cuerpo);
+    padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: center;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .visor {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    min-height: calc(100svh - 32px);
+    padding: 22px 22px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  /* esquinas de encuadre */
+  .esq { position: absolute; width: 26px; height: 26px; border: 0 solid var(--linea); pointer-events: none; }
+  .esq.tl { top: 0; left: 0; border-top-width: 2px; border-left-width: 2px; }
+  .esq.tr { top: 0; right: 0; border-top-width: 2px; border-right-width: 2px; }
+  .esq.bl { bottom: 0; left: 0; border-bottom-width: 2px; border-left-width: 2px; }
+  .esq.br { bottom: 0; right: 0; border-bottom-width: 2px; border-right-width: 2px; }
+
+  .hud {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: .08em;
+    color: var(--tenue);
+    font-variant-numeric: tabular-nums;
+  }
+  .rec { display: inline-flex; align-items: center; gap: 8px; color: var(--texto); }
+  .rec i {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--tally);
+    box-shadow: 0 0 10px var(--tally);
+    animation: titilar 1.2s steps(1) infinite;
+  }
+  @keyframes titilar { 50% { opacity: .15; } }
+
+  .cuerpo { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+
+  .eyebrow {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--oro);
+  }
+  .mensaje { margin: 0; display: flex; flex-direction: column; gap: 1em; }
+  .mensaje p {
+    margin: 0;
+    font-size: clamp(1.2rem, 4.6vw, 1.45rem);
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+  .mensaje p.pd {
+    font-style: italic;
+    font-size: clamp(1.05rem, 4vw, 1.2rem);
+    color: var(--tenue);
+    padding-top: .9em;
+    border-top: 1px dashed rgba(152, 161, 189, .35);
+  }
+
+  /* zócalo */
+  .zocalo {
+    align-self: flex-start;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    animation: entrar .7s cubic-bezier(.2, .8, .2, 1) .4s both;
+  }
+  .zocalo-nombre {
+    background: var(--oro);
+    color: #1a1406;
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: clamp(2.2rem, 11vw, 3.2rem);
+    line-height: 1;
+    letter-spacing: -.02em;
+    padding: .18em .4em .2em;
+  }
+  .zocalo-sub {
+    align-self: flex-start;
+    background: var(--texto);
+    color: var(--fondo);
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    padding: 7px 12px;
+  }
+  @keyframes entrar { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rec i, .zocalo { animation: none; }
+  }
+</style>
+</head>
+<body>
+<main class="visor">
+  <span class="esq tl"></span><span class="esq tr"></span><span class="esq bl"></span><span class="esq br"></span>
+
+  <header class="hud">
+    <span class="rec"><i></i>REC</span>
+    <span id="tc">00:00:00:00</span>
+  </header>
+
+  <div class="cuerpo">
+    <p class="eyebrow">Despedida de Multimedia · 2026</p>
+    <div class="mensaje">
+      <p>Gadi, agradecemos tu compromiso y entrega al servicio. Tu participación e iniciativa en el equipo, tus ganas de seguir aprendiendo y creciendo. ¡Que este 2027 sea un año lleno de conquistas y propósitos cumplidos en cada área de tu vida!</p>
+      <p class="pd">Pd: Que este 2027 te cases con Mi**, perdón, quisimos escribir 2037 😂</p>
+    </div>
+    <div class="zocalo">
+      <span class="zocalo-nombre">Gadi</span>
+      <span class="zocalo-sub">Equipo de Multimedia</span>
+    </div>
+  </div>
+
+  <footer class="hud">
+    <span>CAM 1 · 1080p25</span>
+    <span>2026 → 2027</span>
+  </footer>
+</main>
+<script>
+  // timecode PAL (25 cuadros por segundo) desde que se abrió la página
+  (function () {
+    var el = document.getElementById("tc"), t0 = performance.now();
+    function dos(n) { return (n < 10 ? "0" : "") + n; }
+    function tick() {
+      var f = Math.floor((performance.now() - t0) / 40);
+      el.textContent = dos(Math.floor(f / 90000)) + ":" + dos(Math.floor(f / 1500) % 60) + ":" + dos(Math.floor(f / 25) % 60) + ":" + dos(f % 25);
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  })();
+</script>
+</body>
+</html>
